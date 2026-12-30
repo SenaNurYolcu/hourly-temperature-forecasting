@@ -1,0 +1,5 @@
+.venv/
+04_veri/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
